@@ -1,0 +1,5 @@
+{
+  "name": "ATS Resume Analyzer",
+  "description": "An AI-powered tool that analyzes resumes, provides an ATS-friendly score, and offers feedback for improvement using the Gemini API.",
+  "requestFramePermissions": []
+}
